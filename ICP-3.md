@@ -2,7 +2,9 @@
 
 ### Class id: 36
 
-### Aim: To perform matrix multiplication using map-reduce programming.
+### Aim: 
+
+To perform matrix multiplication using map-reduce programming.
 
 ### Feature steps: 
 
