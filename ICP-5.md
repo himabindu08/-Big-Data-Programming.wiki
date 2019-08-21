@@ -114,5 +114,38 @@ Display the table
 
 ![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-sql%20import%20part3%201.png)
 
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-sql%20import%20part3%202.png)
 
+* Now result that it is successfully imported
 
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-imported%20part3%20to%20hive.png)
+
+In order to perform statistics, wordcount and to identify patterns, first we need to create a table wordcount from shakespeare.txt file.
+
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-table%20wordcount%20creation%201.png)
+
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-table%20wordcount%20creation%202.png)
+
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-table%20wordcount%20creation%203.png)
+
+* output to perform statistics on the data.
+
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-perform%20statistics.png)
+
+*  output to perform wordcount on the data.
+
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-table%20wordcount%20result%201.png)
+
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-table%20wordcount%20result%202.png)
+
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-table%20wordcount%20result%203.png)
+
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-table%20wordcount%20result%204.png)
+
+* identify patterns
+
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-identify%20patterns%201.png)
+
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-identify%20patterns%202.png)
+
+![](https://github.com/himabindu08/-Big-Data-Programming/blob/master/ICP5/Documentation/3-identify%20patterns%203.png)
